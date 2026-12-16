@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" font-family="sans-serif">
+<rect width="920" height="440" fill="#F3E5CE"/>
+<text x="36" y="50" font-size="27" font-weight="700" fill="#3A2A1A">“pão quentinho toda manhã”</text>
+<text x="36" y="78" font-size="15" fill="#8A6F52">Padaria Sol Nascente · marchinha a 132 bpm · C4 maior (pentatônica)</text>
+<rect x="36" y="104" width="848" height="54" rx="27" fill="#2E2118"/>
+<line x1="66.0" y1="131" x2="66.0" y2="109" stroke="#E8C87E" stroke-width="2"/>
+<line x1="105.4" y1="131" x2="105.4" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="144.8" y1="131" x2="144.8" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="184.2" y1="131" x2="184.2" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="223.6" y1="131" x2="223.6" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="263.0" y1="131" x2="263.0" y2="109" stroke="#E8C87E" stroke-width="2"/>
+<line x1="302.4" y1="131" x2="302.4" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="341.8" y1="131" x2="341.8" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="381.2" y1="131" x2="381.2" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="420.6" y1="131" x2="420.6" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="460.0" y1="131" x2="460.0" y2="109" stroke="#E8C87E" stroke-width="2"/>
+<line x1="499.4" y1="131" x2="499.4" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="538.8" y1="131" x2="538.8" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="578.2" y1="131" x2="578.2" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="617.6" y1="131" x2="617.6" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="657.0" y1="131" x2="657.0" y2="109" stroke="#E8C87E" stroke-width="2"/>
+<line x1="696.4" y1="131" x2="696.4" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="735.8" y1="131" x2="735.8" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="775.2" y1="131" x2="775.2" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="814.6" y1="131" x2="814.6" y2="119" stroke="#E8C87E" stroke-width="2"/>
+<line x1="854.0" y1="131" x2="854.0" y2="109" stroke="#E8C87E" stroke-width="2"/>
+<line x1="460" y1="108" x2="460" y2="154" stroke="#C0392B" stroke-width="4"/>
+<text x="460" y="184" text-anchor="middle" font-size="13" fill="#8A6F52">FM 98.6 — a estação do jingle</text>
+<rect x="56.0" y="316" width="95.5" height="17" rx="8" fill="#C0392B"/>
+<text x="56.0" y="309" font-size="13" fill="#5C4633">C4</text>
+<text x="56.0" y="382" font-size="12" fill="#8A6F52">pão</text>
+<rect x="151.6" y="267" width="95.5" height="17" rx="8" fill="#D98E2B"/>
+<text x="151.6" y="260" font-size="13" fill="#5C4633">G4</text>
+<text x="151.6" y="382" font-size="12" fill="#8A6F52">quentinho</text>
+<rect x="246.9" y="253" width="95.5" height="17" rx="8" fill="#2E6E5E"/>
+<text x="246.9" y="246" font-size="13" fill="#5C4633">A4</text>
+<text x="246.9" y="382" font-size="12" fill="#8A6F52">quentinho</text>
+<rect x="342.4" y="267" width="95.5" height="17" rx="8" fill="#7A4A21"/>
+<text x="342.4" y="260" font-size="13" fill="#5C4633">G4</text>
+<text x="342.4" y="382" font-size="12" fill="#8A6F52">quentinho</text>
+<rect x="437.8" y="302" width="95.5" height="17" rx="8" fill="#C0392B"/>
+<text x="437.8" y="295" font-size="13" fill="#5C4633">D4</text>
+<text x="437.8" y="382" font-size="12" fill="#8A6F52">toda</text>
+<rect x="533.3" y="267" width="95.5" height="17" rx="8" fill="#D98E2B"/>
+<text x="533.3" y="260" font-size="13" fill="#5C4633">G4</text>
+<text x="533.3" y="382" font-size="12" fill="#8A6F52">toda</text>
+<rect x="628.7" y="253" width="95.5" height="17" rx="8" fill="#2E6E5E"/>
+<text x="628.7" y="246" font-size="13" fill="#5C4633">A4</text>
+<text x="628.7" y="382" font-size="12" fill="#8A6F52">manhã</text>
+<rect x="724.2" y="316" width="191.1" height="17" rx="8" fill="#7A4A21"/>
+<text x="724.2" y="309" font-size="13" fill="#5C4633">C4</text>
+<text x="724.2" y="382" font-size="12" fill="#8A6F52">manhã</text>
+<text x="36" y="420" font-size="14" fill="#8A6F52">uma nota por sílaba, última longa na tônica — gerado pelo próprio ara864</text></svg>
